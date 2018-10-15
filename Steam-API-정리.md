@@ -9,4 +9,10 @@ appid / uint32 / ✔ / AppID that we're getting user count for
 
 ```
 https://api.steampowered.com/ISteamApps/GetAppList/v2
+```  
+
+## [Get Store Detail](https://steamdb.info/blog/store-prices-api/)
+
+```
+https://store.steampowered.com/api/appdetails/
 ```
